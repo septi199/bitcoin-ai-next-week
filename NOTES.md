@@ -1,0 +1,3 @@
+# Design notes
+
+The entry is one sentence built from three beats — Bitcoin's bold move past $120,000, the AI agents' panicked overreaction, and a deadpan twist where the agents monetize their own failure with a podcast — because the judge rewards a specific, surprising commitment over a vague mood, and the comedy lands on the agents blaming the humans they were hired to replace. The program assembles the line from its beats, checks it against the gate (1–280 characters, a single non-blank line), and writes it deterministically to `$MAKEFUN_OUTPUT_DIR/entry.txt`, so every run produces byte-identical output with no network access and no dependencies beyond Node 22.
